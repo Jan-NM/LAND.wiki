@@ -41,11 +41,11 @@ LAND can be used via the command window or by opening a user interface. To open 
 * configure a [MEX environment](https://de.mathworks.com/support/requirements/supported-compilers.html) by downloading and installing a Matlab-supported C++ compiler
 * open "...\LAND-master\utilities\ataiya_kdtree\..." in Matlab's current folder panel
 * execute the following commands in MATLAB's command window to setup the mex environment
-```
-mex -setup C++
-mex kdtree_build.cpp
-mex kdtree_ball_query.cpp
-mex kdtree_delete.cpp
+
+    mex -setup C++
+    mex kdtree_build.cpp
+    mex kdtree_ball_query.cpp
+    mex kdtree_delete.cpp
 
 ## Quick Start Guide
 
