@@ -19,11 +19,10 @@ To run LAND the following programs and toolboxes are required:
   - Statistics and Machine Learning Toolbox
   - Image Processing Toolbox
 - External dependencies:
-  - multiWaitbar (link to repository at Matlab File Exchange)
-  - (optional) Andrea Tagliasacchi’s kdtree (link to repository at Github)
+  - [multiWaitbar](https://de.mathworks.com/matlabcentral/fileexchange/26589-multiwaitbar-label-varargin)
+  - (optional) [ataiya/kdtree](https://github.com/ataiya/kdtree)
 
 A copy of multiWaitbar is included in this distribution, a separate download and installation is not necessary. For faster computation LAND’s algorithm utilize a k-d tree included in Matlab’s Statistics and Machine Learning Toolbox. Since it’s performance is quite low we recommend to install Andrea Tagliasachhi’s kdtree. 
 
 Hardware:
-Beside the minimum system requirements to run Matlab, a minimum of 8 GByte RAM
-are recommended.
+Beside the minimum system requirements to run Matlab, a minimum of 8 GByte RAM are recommended.
